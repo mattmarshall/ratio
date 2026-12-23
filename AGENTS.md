@@ -133,6 +133,15 @@ apps, tax packs, EAC/forecast
 the figures those apps read. `rules:approve` and `config:promote` are not
 scopes: the fence is absence.
 
+**Clients depend on Ratio; Ratio never depends on a client.** A client owns
+its evidence, its categories, its mapping onto a book's accounts, and the
+adapter that posts them. Add an intake feature only in a form any client could
+use: no client's name, account names or identifiers in this tree. What crosses
+is a versioned contract, never a shared database or another tool's storage. A
+client whose records can still change sends a period once it is finished, and a
+later change arrives as a new entry — never as an edit to a posted one.
+⚠ There is no correction policy yet, so do not imply one.
+
 **`BookKind` is one list, not a fork.** A Book is a journal plus
 content-addressed configuration, independent of Funds and WorkOS organizations.
 Kind selects the chart and the screens. `UNSPECIFIED` is the proto default, not
